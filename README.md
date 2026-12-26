@@ -1,33 +1,51 @@
 # ICIK Robot Brain SDK
 
-**Build for a future of interoperable robotics.**
+**Developer SDK / SDK développeur**
 
-An Icikonshop Robotics initiative.
+[English](#english) · [Français](#français)
 
-## Vision / Notre vision
+## English
 
-ICIK Robot Brain aims to become a personalized, portable digital brain independent of physical robot hardware. This repository introduces the planned developer SDK.
+An Icikonshop Robotics initiative. ICIK Robot Brain aims to become a personalized, portable digital brain independent of physical robot hardware.
 
-ICIK Robot Brain ambitionne de devenir un cerveau numérique personnel et transférable, indépendant du corps physique du robot. Ce dépôt présente le futur SDK développeur.
+### Planned scope
 
-## Planned scope / Périmètre envisagé
+Developer interfaces and client libraries; authorized interaction with Robot Brain; capability discovery; synthetic examples, mock clients and simulation tests; third-party integration documentation.
 
-- Developer interfaces and client libraries.
-- Authorized interaction with Robot Brain services.
-- Robot capability discovery and interoperability.
-- Synthetic examples, mock clients and simulation-based tests.
-- Documentation for third-party integrations.
+### Participation and status
 
-## Get involved / Participer
+Share requirements through [GitHub Issues](https://github.com/Icikonshop/icik-robot-brain-sdk/issues). Do not submit credentials, personal information, real memory exports or proprietary third-party code. Physical integrations require independent safety controls and explicit authorization.
 
-Developers, researchers and robot manufacturers are welcome to share ideas and interoperability requirements through GitHub Issues. Please do not submit credentials, personal information or proprietary third-party code.
+Early-stage public presentation. No SDK package, working API or certified compatibility is announced. No manufacturer partnership is announced. Licensing remains under review; no open-source license is granted.
 
-## Project status / Statut
+## Français
 
-Early-stage public project presentation. No SDK package, working API, certified compatibility or manufacturer partnership is currently announced. Physical integrations will require independent safety controls and explicit authorization.
+Une initiative d'Icikonshop Robotics. ICIK Robot Brain ambitionne de devenir un cerveau numérique personnel et portable, indépendant du matériel robotique.
 
-## Licensing / Licence
+### Périmètre envisagé
 
-The software licensing policy is under review. No open-source software license is granted by this presentation.
+Interfaces et bibliothèques clientes ; interactions autorisées avec Robot Brain ; découverte des capacités ; exemples fictifs, clients simulés et tests en simulation ; documentation des intégrations tierces.
 
-© 2026 Icikonshop SASU. All rights reserved.
+### Participation et statut
+
+Proposez vos besoins via les [Issues GitHub](https://github.com/Icikonshop/icik-robot-brain-sdk/issues). Ne transmettez ni identifiants, ni données personnelles, ni exports réels de mémoire, ni code propriétaire tiers. Les intégrations physiques nécessitent des contrôles de sécurité indépendants et une autorisation explicite.
+
+Présentation publique en phase initiale. Aucun paquet SDK, API opérationnelle ni compatibilité certifiée n'est annoncé. Aucun partenariat fabricant n'est annoncé. Les licences restent en étude ; aucune licence open source n'est accordée.
+
+## Related projects / Projets associés
+
+- [ICIK Robot Brain API](https://github.com/Icikonshop/icik-robot-brain-api)
+- [ICIK Robotics Community](https://github.com/Icikonshop/icik-robotics-community)
+
+## Community documents / Documents communautaires
+
+- [CONTRIBUTING](https://github.com/Icikonshop/icik-robotics-community/blob/main/CONTRIBUTING.md)
+- [CODE_OF_CONDUCT](https://github.com/Icikonshop/icik-robotics-community/blob/main/CODE_OF_CONDUCT.md)
+- [SECURITY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SECURITY.md)
+- [GOVERNANCE](https://github.com/Icikonshop/icik-robotics-community/blob/main/GOVERNANCE.md)
+- [LICENSING](https://github.com/Icikonshop/icik-robotics-community/blob/main/LICENSING.md)
+- [ROADMAP](https://github.com/Icikonshop/icik-robotics-community/blob/main/ROADMAP.md)
+- [SAFETY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SAFETY.md)
+- [PARTNERSHIPS](https://github.com/Icikonshop/icik-robotics-community/blob/main/PARTNERSHIPS.md)
+
+© 2026 Icikonshop SASU. All rights reserved / Tous droits réservés.
